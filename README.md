@@ -107,3 +107,22 @@ low_power_riscv_core/
 
 Branch prediction, byte and halfword accesses, CSR and exception support, a register-file macro or latch array, scan insertion using the `test_enable` input, a hardware CPI divider, formal checks of the forwarding and hazard logic, and power estimation with simulation activity.
 
+
+## System Architecture & Block Diagrams
+
+![RISC-V Processor Diagram](docs/diagrams/block_diagram.dot)
+
+![RISC-V Processor Diagram](docs/diagrams/block_diagram.png)
+
+![RISC-V Processor Diagram](docs/diagrams/block_diagram.svg)
+
+![RISC-V Processor Diagram](docs/diagrams/datapath.dot)
+
+![RISC-V Processor Diagram](docs/diagrams/datapath.png)
+
+![RISC-V Processor Diagram](docs/diagrams/datapath.svg)
+
+![RISC-V Processor Diagram](docs/diagrams/reference_program_rtl_trace.png)
+
+![RISC-V Processor Diagram](docs/diagrams/reference_program_timing.png)
+
